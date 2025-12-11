@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "653029456103",
+    "project_id": "swipeandtype",
+    "storage_bucket": "swipeandtype.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:653029456103:android:f720d2606b18f415ab8a42",
+        "android_client_info": {
+          "package_name": "com.example.swipe_and_type"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDr-b9KRdWnCwb5kmd0GC9V5dAH5lk-Oc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

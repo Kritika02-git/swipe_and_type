@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="facebook_app_id">486905800478210</string>
+    <string name="fb_login_protocol_scheme">fb486905800478210</string>
+    <string name="facebook_client_token">7007f5e2e9693da191584116c082738a</string>
+    <string name="app_name">"swipe and type"</string>
+
+</resources>
+
